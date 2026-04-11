@@ -3,6 +3,7 @@ import { useLocation } from 'wouter';
 import { useAuth } from '../../contexts/AuthContext';
 import { useCart } from '../../contexts/CartContext';
 import { Menu, X, ShoppingCart, User, LogOut, Package } from 'lucide-react';
+import logo from "/device.png";
 
 export const Navbar: React.FC = () => {
   const [, setLocation] = useLocation();
@@ -30,7 +31,7 @@ export const Navbar: React.FC = () => {
             className="flex items-center gap-2 cursor-pointer"
             onClick={() => navigateTo('/')}
           >
-            <Package className="w-6 h-6 text-[#C9A84C]" />
+           <img src="/storehub/favicon/device.png" alt="StoreHub Logo" className="h-8 w-8 object-contain" />
             <span className="text-2xl font-bold text-gray-900">StoreHub</span>
           </div>
 
